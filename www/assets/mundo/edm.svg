@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280">
+  <rect width="480" height="280" fill="#1a0f1f"/>
+  <rect x="20" y="30" width="440" height="140" rx="6" fill="#0d0612"/>
+  <path d="M30 120 L60 60 L90 140 L120 50 L150 130 L180 70 L210 125 L240 55 L270 135 L300 80 L330 120 L360 65 L390 128 L420 75 L450 115" fill="none" stroke="#c084fc" stroke-width="2"/>
+  <path d="M30 155 L450 155" fill="none" stroke="#22d3ee" stroke-width="1.5" opacity=".6"/>
+  <rect x="40" y="188" width="48" height="48" rx="4" fill="#4c1d95"/><rect x="98" y="188" width="48" height="48" rx="4" fill="#5b21b6"/>
+  <rect x="156" y="188" width="200" height="48" rx="4" fill="#312e81"/>
+  <circle cx="64" cy="212" r="8" fill="#f0abfc"/><circle cx="122" cy="212" r="8" fill="#f0abfc"/>
+  <text x="28" y="22" fill="#e9d5ff" font-family="Segoe UI,sans-serif" font-size="13" font-weight="600">DAW · sinusoides y filtros</text>
+</svg>

@@ -1,0 +1,50 @@
+--- MÓVIL Android (pegá esto + el APK) ---
+
+Hola 👋
+
+Les paso *Señales Intro* para el parcial: app instalada en el Android (no abre Chrome suelto).
+
+📲 Instalan el APK (analisis-senales-intro.apk):
+   Ajustes → permitir “orígenes desconocidos” para WhatsApp/Archivos → abrir el archivo → Instalar.
+
+🎧 Auriculares + botón *Play* en cada módulo.
+
+Va *sin PC* y sin WiFi del profe; internet solo ayuda con algunas fotos.
+
+Cuenta opcional. Dudas, me escriben.
+
+(Las instrucciones detalladas van en INSTALAR-APK.txt si mandas también el ZIP.)
+
+--- Si Windows dice “archivo peligroso” (pegá esto a la colega) ---
+
+Mirna, no es un instalador ni un virus: es una carpeta de estudio (HTML + un Abrir.bat que solo abre Chrome/Edge en tu PC). WhatsApp pone una marca de “vino de internet” y Windows se asusta del .bat.
+
+En el ZIP (antes de descomprimir, o en la carpeta ya extraída):
+1) Clic derecho → Propiedades.
+2) Abajo: casilla *Desbloquear* → Aplicar → Aceptar.
+3) Entonces sí: doble clic en *Abrir.bat*.
+Si sale “Windows protegió tu PC”: Más información → Ejecutar de todas formas.
+
+No instala nada en Program Files. Si prefieres no tocar el .bat, te mando el enlace de OneDrive (abrir en el navegador, sin WhatsApp).
+
+--- PC: Corto (pegá esto + el ZIP) ---
+
+Hola 👋
+
+Les mando un mini-lab de *Análisis de señales* (primer parcial): no es un PDF aburrido — abren la app en el navegador, tocan *Play* y ven ondas, vinilo vs MP3, pulsos, cosas del día a día.
+
+📦 1) Descomprimen el ZIP
+▶️ 2) Doble clic en *Abrir.bat*
+🎧 3) Auriculares recomendados
+
+La cuenta es opcional; el avance queda en *tu* PC.
+
+Cualquier cosa me escriben. ¡Éxitos con el parcial!
+
+--- Un poco más (si quieren contexto) ---
+
+Es la intro al curso: señales continuas/discretas, sinusoidales, impulso, escalón, simetría, causalidad, etc. — con gráficas que se mueven y 12 módulos con mini demostraciones.
+
+Solo Windows + navegador (Chrome/Edge). No instalen nada raro: el .bat levanta un servidor local en un segundo.
+
+Si la pantalla sale en blanco: no abran el HTML a mano; usen *Abrir.bat*.

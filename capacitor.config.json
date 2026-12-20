@@ -1,0 +1,12 @@
+{
+  "appId": "ve.hernan.analisissenalesintro",
+  "appName": "Señales Intro",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}

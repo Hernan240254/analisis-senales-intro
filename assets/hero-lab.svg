@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Laboratorio electrónico con osciloscopio">
+  <defs>
+    <linearGradient id="mesa" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e7dcc8"/><stop offset="100%" stop-color="#d4c4b0"/></linearGradient>
+    <linearGradient id="osc" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2d2a26"/><stop offset="100%" stop-color="#1a1614"/></linearGradient>
+    <filter id="sh"><feDropShadow dx="0" dy="8" stdDeviation="12" flood-opacity=".35"/></filter>
+  </defs>
+  <rect width="800" height="520" fill="#f9f4e8"/>
+  <rect x="0" y="320" width="800" height="200" fill="url(#mesa)"/>
+  <rect x="48" y="72" width="340" height="248" rx="14" fill="url(#osc)" filter="url(#sh)"/>
+  <rect x="72" y="100" width="292" height="168" rx="6" fill="#0a2e1a"/>
+  <path d="M88 220 Q150 90 220 170 T392 130" fill="none" stroke="#67e8f9" stroke-width="3"/>
+  <path d="M88 235 Q170 150 250 210 T392 185" fill="none" stroke="#fde047" stroke-width="2.5"/>
+  <rect x="420" y="108" width="332" height="212" rx="12" fill="#fffdf8" stroke="#e7dcc8" filter="url(#sh)"/>
+  <image href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3Crect fill='%231c1917' width='320' height='180'/%3E%3Cpath d='M10 90 Q80 30 150 90 T290 70' stroke='%23a54d2d' fill='none' stroke-width='2'/%3E%3C/svg%3E" x="436" y="124" width="300" height="168"/>
+  <rect x="120" y="340" width="200" height="56" rx="6" fill="#4b2c20"/>
+  <circle cx="160" cy="368" r="8" fill="#fbbf24"/><circle cx="200" cy="368" r="8" fill="#22d3ee"/><circle cx="240" cy="368" r="8" fill="#f472b6"/>
+  <text x="340" y="376" fill="#3d2c24" font-family="Georgia,serif" font-size="22">Tu materia vive aquí</text>
+  <rect x="48" y="408" width="704" height="72" rx="10" fill="#4b2c20"/>
+  <text x="72" y="448" fill="#f9f4e8" font-family="Georgia,serif" font-size="24">x(t) → sistema → y(t)</text>
+  <text x="72" y="472" fill="#d4c4b0" font-family="Segoe UI,sans-serif" font-size="14">Del osciloscopio al juego, al beat y al reel — misma matemática</text>
+</svg>

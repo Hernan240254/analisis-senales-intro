@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280">
+  <rect width="480" height="280" fill="#18181b"/>
+  <rect x="48" y="70" width="384" height="120" rx="8" fill="#27272a" stroke="#71717a"/>
+  <rect x="60" y="82" width="48" height="48" fill="#3f3f46"/><rect x="116" y="82" width="48" height="48" fill="#3f3f46"/>
+  <rect x="172" y="82" width="48" height="48" fill="#52525b"/><rect x="228" y="82" width="48" height="48" fill="#3f3f46"/>
+  <rect x="284" y="82" width="48" height="48" fill="#3f3f46"/><rect x="340" y="82" width="72" height="48" fill="#eab308" opacity=".85"/>
+  <path d="M60 200 L420 200" stroke="#eab308" stroke-width="2"/>
+  <path d="M60 200 L80 170 L100 210 L120 175 L140 205 L160 168 L180 198 L200 172 L220 200 L240 165 L260 195 L280 170 L300 200 L320 178 L340 195 L360 172 L380 200 L400 180 L420 192" fill="none" stroke="#facc15" stroke-width="1.5"/>
+  <text x="48" y="48" fill="#fafafa" font-size="13" font-weight="600" font-family="Segoe UI">Render · picos y transitorios</text>
+</svg>

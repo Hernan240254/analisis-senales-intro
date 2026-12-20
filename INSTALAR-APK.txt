@@ -1,0 +1,21 @@
+SEÑALES INTRO — Android (sin PC)
+================================
+
+Archivo: analisis-senales-intro.apk
+
+1) En el móvil Android 10 o superior:
+   Ajustes → Seguridad → permitir instalar apps de orígenes desconocidos
+   (o “Instalar apps desconocidas” solo para Chrome / Archivos / WhatsApp).
+
+2) Abre el APK que te enviaron (WhatsApp → Descargar → abrir).
+
+3) Instalar → abrir. Icono: “Señales Intro”.
+
+4) Auriculares recomendados. Primera vez: toca Play para activar el audio.
+
+5) La cuenta es opcional; el avance queda en ESTE teléfono.
+
+Sin internet: módulos, gráficas y sonido funcionan.
+Con internet: algunas fotos de portada cargan mejor (hay copia local si fallan).
+
+Reconstruir en tu PC: Construir-APK.bat

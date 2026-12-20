@@ -1,0 +1,25 @@
+Análisis de señales — Intro (DOR, sin Cadena)
+
+Carpeta: C:\Proyectos\analisis-senales-intro
+
+Abrir (recomendado):
+  - Doble clic en Abrir.bat
+    (servidor local http://127.0.0.1:3847/ y abre el navegador)
+
+Compartir con otros:
+  - Compartir.bat  → ZIP en el Escritorio para enviar
+  - Abrir-Red.bat  → enlace para quien está en tu misma WiFi
+  - COMPARTIR.md   → todas las opciones (túnel, Netlify, etc.)
+
+También puede abrir index.html; los scripts van en cadena (sin módulos ES).
+Si algo falla, use Abrir.bat con ?v=5 para refrescar caché.
+
+Novedades:
+  - Landing con “para qué sirve” y ejemplos del mundo real
+  - Crear cuenta / Entrar / Perfil (progreso en este equipo, sin nube)
+  - Cada módulo: bloque multimedia + gráfica + quiz
+  - Examen 15 preguntas, identificar 4 gráficas (14 pasos de avance)
+
+Progreso: localStorage (invitado o por correo si tienes cuenta)
+
+Registro: ideaos\goalos\REGISTRO-PRODUCTOS-DOR.md

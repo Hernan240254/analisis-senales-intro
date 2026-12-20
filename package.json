@@ -1,0 +1,16 @@
+{
+  "name": "analisis-senales-intro",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Análisis de señales — Intro (web + APK Android)",
+  "scripts": {
+    "apk": "node scripts/empaquetar-apk.mjs"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.4",
+    "@capacitor/core": "^6.2.4"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.4"
+  }
+}
