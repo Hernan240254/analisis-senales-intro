@@ -737,6 +737,25 @@ h1 {
   margin-top: 1rem;
 }
 
+.legal-check {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0;
+}
+
+.legal-check li {
+  padding: 0.35rem 0 0.35rem 1.5rem;
+  position: relative;
+}
+
+.legal-check li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--marca, #1a5f4a);
+  font-weight: 700;
+}
+
 .perfil-cab {
   display: flex;
   gap: 1rem;

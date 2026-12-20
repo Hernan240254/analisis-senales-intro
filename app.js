@@ -345,6 +345,7 @@ function pintarRegistro() {
         <label>Contraseña <input name="clave" type="password" required minlength="4" autocomplete="new-password" /></label>
         <label>Repetir contraseña <input name="clave2" type="password" required autocomplete="new-password" /></label>
         <button type="submit" class="btn btn-prim">Registrarme</button>
+        <p class="legal-check">Al crear la cuenta aceptas los <a href="#legal">términos y privacidad</a> (estudio local).</p>
         <p class="msg bad" id="reg-err" hidden></p>
       </form>
       <p class="auth-alt">¿Ya tienes cuenta? <a href="#entrar">Entrar</a></p>
@@ -670,6 +671,10 @@ function enrutar() {
     pintarPerfil();
     return;
   }
+  if (head === "legal") {
+    pintarLegal();
+    return;
+  }
   if (head === "inicio" || head === "modulos" || head === "") {
     pintarLanding();
     if (head === "modulos") {
@@ -696,6 +701,24 @@ function enrutar() {
   pintarLanding();
 }
 
+function pintarLegal() {
+  activarNav("");
+  actualizarBarraAuth();
+  document.title = `Términos · ${META.titulo}`;
+  vista.innerHTML = `
+    <h1>Términos y privacidad (estudio)</h1>
+    <div class="bloque">
+      <p>Resumen: laboratorio didáctico; no es curso oficial ni asesoría profesional.</p>
+      <h2>Datos</h2>
+      <p>Nombre, correo y contraseña hasheada en <code>localStorage</code> de este navegador. Sin servidor propio.</p>
+      <h2>Contenido e imágenes</h2>
+      <p>Texto original y fórmulas de enseñanza estándar. Fotos bajo licencia Unsplash (detalle en <code>docs/LICENCIAS-IMAGENES.md</code> del proyecto).</p>
+      <h2>Opiniones</h2>
+      <p>El formulario Google es voluntario y lo regula Google.</p>
+      <p><a href="#registro">Crear cuenta</a> · <a href="#uso">Uso</a></p>
+    </div>`;
+}
+
 function pintarUso() {
   activarNav("uso");
   actualizarBarraAuth();
@@ -708,7 +731,7 @@ function pintarUso() {
     <h1>Uso y compartir</h1>
     <div class="bloque">
       <p>Material de estudio para el primer contacto con señales. No sustituye el curso oficial ni la cátedra.</p>
-      <p><strong>Crear cuenta / Entrar</strong> (opcional) guarda tu avance <strong>solo en este navegador</strong>.</p>
+      <p><strong>Crear cuenta / Entrar</strong> (opcional) guarda tu avance <strong>solo en este navegador</strong>. <a href="#legal">Términos y privacidad</a>.</p>
       <h2>Enlace del curso</h2>
       <p><strong><a href="${base}" target="_blank" rel="noopener">${base}</a></strong></p>
       <p class="cuerpo muted">En el móvil: menú del navegador → <strong>Añadir a pantalla de inicio</strong>.</p>
